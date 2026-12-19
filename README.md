@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Mobile-Real-User-Monitoring-Rum/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Mobile-Real-User-Monitoring-Rum?style=flat-square&logo=github&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Mobile-Real-User-Monitoring-Rum/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Mobile-Real-User-Monitoring-Rum?style=flat-square&logo=github&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Mobile-Real-User-Monitoring-Rum/forks"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Mobile-Real-User-Monitoring-Rum?style=flat-square&logo=github&color=blue" alt="GitHub Forks" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Mobile-Real-User-Monitoring-Rum/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Mobile-Real-User-Monitoring-Rum?style=flat-square&color=green" alt="License" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Mobile-Real-User-Monitoring-Rum/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Mobile-Real-User-Monitoring-Rum?style=flat-square&color=red" alt="Issues" /></a>
@@ -44,7 +44,7 @@ The **Mobile Real User Monitoring (RUM)** market is estimated at **$4.2B–$5.8B
 
 ## 🌟 Open-Source GitHub Projects
 
-| Project | ⭐ Stars | Platforms | Description |
+| Project | ⭐ GitHub_Stars | Platforms | Description |
 |---|---|---|---|
 | **[OpenTelemetry Android](https://github.com/open-telemetry/opentelemetry-android)** | [![Stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-android?style=social)](https://github.com/open-telemetry/opentelemetry-android/stargazers) | Android | Official CNCF OpenTelemetry SDK for Android: auto-instruments Activity/Fragment lifecycles, slow/frozen frames, crashes, ANRs, OkHttp calls |
 | **[OpenTelemetry Swift](https://github.com/open-telemetry/opentelemetry-swift)** | [![Stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-swift?style=social)](https://github.com/open-telemetry/opentelemetry-swift/stargazers) | iOS, iPadOS, tvOS, watchOS | Official CNCF OpenTelemetry SDK for Apple platforms: UIKit/SwiftUI lifecycles, URLSession spans, OTLP export |
@@ -67,7 +67,7 @@ The **Mobile Real User Monitoring (RUM)** market is estimated at **$4.2B–$5.8B
 | **[LeakCanary (Square)](https://github.com/square/leakcanary)** | [![Stars](https://img.shields.io/github/stars/square/leakcanary?style=social)](https://github.com/square/leakcanary/stargazers) | Android | Automated memory leak detection & heap dump analysis |
 | **[otel-kmp](https://github.com/open-telemetry/opentelemetry-kotlin)** | [![Stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-kotlin?style=social)](https://github.com/open-telemetry/opentelemetry-kotlin/stargazers) | KMP (Android + iOS) | Unified distributed tracing & RUM spans across shared Kotlin Multiplatform codebases |
 
-> **Star counts** are live via badges (style=social). Click any badge to view stargazers. Table sorted by stars **descending** (as of Dec 2024).
+> **Stars_Counts** are live via badges (style=social). Click any badge to view stargazers. Table sorted by GitHub_Stars **descending** (as of Dec 2024).
 
 ---
 
