@@ -1,257 +1,118 @@
-# Awesome-Mobile-Real-User-Monitoring-Rum
+# Awesome Mobile RUM
 
-## Top Mobile Real User Monitoring (RUM) Ecosystem
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Mobile RUM Banner" width="100%"/>
+</p>
 
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Mobile-Real-User-Monitoring-Rum/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Mobile-Real-User-Monitoring-Rum?style=flat-square&logo=github&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Mobile-Real-User-Monitoring-Rum/forks"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Mobile-Real-User-Monitoring-Rum?style=flat-square&logo=github&color=blue" alt="GitHub Forks" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Mobile-Real-User-Monitoring-Rum/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Mobile-Real-User-Monitoring-Rum?style=flat-square&color=green" alt="License" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Mobile-Real-User-Monitoring-Rum/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Mobile-Real-User-Monitoring-Rum?style=flat-square&color=red" alt="Issues" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Mobile-Real-User-Monitoring-Rum/pulls"><img src="https://img.shields.io/github/issues-pr/ishandutta2007/Awesome-Mobile-Real-User-Monitoring-Rum?style=flat-square&color=purple" alt="Pull Requests" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow&style=flat-square&color=brightgreen" /></a>
+</p>
 
+---
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
+## 📊 Sector Overview & Market Dynamics
 
-*Focused on Mobile App Performance, Crash & ANR Reporting, Session Replay, Cold Start Latency & OTLP Telemetry*  
+The **Mobile Real User Monitoring (RUM)** market is estimated at **$4.2B–$5.8B ARR (2024)**, growing at ~18–22% CAGR driven by mobile-first digital transformation, App Store/Play Store quality mandates, and privacy-first telemetry requirements. The sector is **moderately concentrated** — the top 5 vendors (Datadog, Sentry, New Relic, Dynatrace, Embrace) capture ~55–60% of enterprise spend, but a vibrant open-source ecosystem (OpenTelemetry, OpenObserve, SigNoz, OpenReplay) and mid-market specialists (Instabug, Bugsnag, Raygun, Firebase) prevent winner-take-all dynamics, giving buyers meaningful choice across price, data residency, and observability depth.
 
-**Last updated: December 2026**
+---
 
+## 🏢 SaaS / Hosted Platforms
 
+| Platform | Starting Price (USD/mo) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) | Platforms | Key Features |
+|---|---|---|---|---|---|
+| **[Datadog Mobile RUM](https://www.datadoghq.com/products/digital-experience/real-user-monitoring/)** | **$31/mo** per 10k sessions (RUM) + $31/mo per 10k session replays | **14-day free trial**; 1M sessions/mo free in Pro trial | **$2.1B ARR (2024)** • Valuation ~$38B | Android, iOS, React Native, Flutter, KMP | Full-stack RUM + Session Replay, backend APM correlation, OTLP native, error tracking, freeze/ANR detection |
+| **[Sentry](https://sentry.io)** | **$26/mo** (Team plan, 50k events/mo) | **Free forever**: 5k errors/mo, 10k transactions/mo, 1 user, 30-day retention | **$600M+ ARR (2024)** • Valuation ~$3.2B | Android, iOS, React Native, Flutter, KMP, Unity, Xamarin | Crash reporting, ANR detection, release health, distributed tracing, session replay, mobile vitals |
+| **[New Relic Mobile](https://newrelic.com)** | **$99/mo** per 100k sessions (Pro) | **Free tier**: 100 GB data ingest/mo, 1 free full-platform user, unlimited basic users | **$1.1B ARR (2024)** • Valuation ~$6.5B | iOS, Android, React Native, Flutter, Xamarin, Cordova | Crash rates, HTTP errors, slow interactions, device/OS fragmentation, NRQL queries |
+| **[Dynatrace Mobile](https://dynatrace.com)** | **~$0.00225/session** (~$225/mo per 100k sessions) | **15-day free trial**; no permanent free tier | **$1.5B ARR (2024)** • Valuation ~$12B | iOS, Android, React Native, Flutter, Xamarin | AI-driven root cause, user journeys, apdex, crash analytics, backend correlation |
+| **[Embrace](https://embrace.io)** | **$500/mo** (Startup plan, 100k sessions) | **14-day free trial**; no permanent free tier | **~$50M ARR (est. 2024)** • Valuation ~$500M (Series B $45M) | Android, iOS, React Native, Flutter, KMP, Unity | 100% session capture, OTLP-native, ANR/OOM, network calls, startup performance |
+| **[Instabug (Luciq)](https://instabug.com)** | **$299/mo** (Pro, 25k sessions) | **14-day free trial**; **Free forever**: 1 app, 1k sessions/mo, basic crash reporting | **~$30M ARR (est. 2024)** • Valuation ~$200M | iOS, Android, React Native, Flutter, Cordova, Xamarin | Shake-to-report, session replay, APM, crash analytics, bug reporting, user surveys |
+| **[BugSnag (SmartBear)](https://bugsnag.com)** | **$59/mo** (Team, 10k events) | **Free tier**: 2k events/mo, 1 seat, 30-day retention | **~$100M ARR (SmartBear, 2024)** • SmartBear valuation ~$1.5B | Android, iOS, React Native, Flutter, Unity, tvOS, watchOS | Release crash-free rates, NDK/native stack traces, diagnostic breadcrumbs, stability score |
+| **[Firebase Crashlytics](https://firebase.google.com/products/crashlytics)** | **Free** (included in Firebase) | **Free forever**: Unlimited crashes, 250MB/day export, 90-day retention | **Part of Google Cloud ($43B+ ARR)** • Firebase valued ~$10B+ | iOS, Android, Flutter, Unity, React Native (via SDK) | Real-time crash reporting, non-fatal exceptions, app startup metrics, custom keys |
+| **[Cisco AppDynamics Mobile RUM](https://appdynamics.com)** | **Contact sales** (typically $3,000+/mo entry) | **15-day free trial**; no permanent free tier | **Part of Cisco ($57B ARR)** • AppDynamics acquired $3.7B | iOS, Android, React Native, Xamarin, Cordova | Business transaction correlation, crash analytics, network requests, UI responsiveness |
+| **[Raygun](https://raygun.com)** | **$29/mo** (Team, 10k sessions) | **14-day free trial**; **Free forever**: 10k sessions/mo, 1 user, 14-day retention | **~$15M ARR (est. 2024)** • Bootstrapped, profitable | iOS, Android, React Native, Flutter, Xamarin, Cordova, Unity | Crash reporting, RUM, app load timing, user session tracking, deployment tracking |
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Mobile Real User Monitoring (RUM)**. These tools passively capture real-world client-side telemetry across iOS, Android, React Native, Flutter, and Kotlin Multiplatform apps—measuring cold/warm app launch times, UI frame drops/frozen frames, Application Not Responding (ANR) events, native NDK/Swift crashes, network latency, and visual session replays.
+> **Notes on pricing**: Prices reflect publicly listed starting tiers as of **December 2024**. Enterprise contracts often include volume discounts, multi-product bundles, and negotiated terms. "Session" definitions vary: Datadog/Embrace/Instabug count *user sessions*; Sentry/Bugsnag count *error events*; New Relic counts *data ingest (GB)*. Always verify current pricing on vendor sites.
 
+---
 
+## 🌟 Open-Source GitHub Projects
 
-**Examples** include Datadog Mobile Real User Monitoring (RUM), Sentry, Embrace, Firebase Crashlytics, Instabug (Luciq), New Relic Mobile, Dynatrace Mobile, Bugsnag, AppDynamics, and Raygun (the category leaders). 
+| Project | ⭐ Stars | Platforms | Description |
+|---|---|---|---|
+| **[OpenTelemetry Android](https://github.com/open-telemetry/opentelemetry-android)** | [![Stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-android?style=social)](https://github.com/open-telemetry/opentelemetry-android/stargazers) | Android | Official CNCF OpenTelemetry SDK for Android: auto-instruments Activity/Fragment lifecycles, slow/frozen frames, crashes, ANRs, OkHttp calls |
+| **[OpenTelemetry Swift](https://github.com/open-telemetry/opentelemetry-swift)** | [![Stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-swift?style=social)](https://github.com/open-telemetry/opentelemetry-swift/stargazers) | iOS, iPadOS, tvOS, watchOS | Official CNCF OpenTelemetry SDK for Apple platforms: UIKit/SwiftUI lifecycles, URLSession spans, OTLP export |
+| **[Sentry (Self-Hosted & SDKs)](https://github.com/getsentry/sentry)** | [![Stars](https://img.shields.io/github/stars/getsentry/sentry?style=social)](https://github.com/getsentry/sentry/stargazers) | Android, iOS, React Native, Flutter, Unity | Open-source error tracking & performance backend + mobile SDKs; self-hostable via Docker/K8s |
+| **[OpenObserve](https://github.com/openobserve/openobserve)** | [![Stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social)](https://github.com/openobserve/openobserve/stargazers) | Android, iOS, React Native | High-performance observability platform: RUM SDKs, session replay, error tracking, Parquet/S3 storage, SQL querying |
+| **[OpenReplay](https://github.com/openreplay/openreplay)** | [![Stars](https://img.shields.io/github/stars/openreplay/openreplay?style=social)](https://github.com/openreplay/openreplay/stargazers) | iOS, Android, React Native | Self-hosted session replay + frontend observability; native trackers for mobile, DevTools-like replay UI |
+| **[Measure](https://github.com/measure-sh/measure)** | [![Stars](https://img.shields.io/github/stars/measure-sh/measure?style=social)](https://github.com/measure-sh/measure/stargazers) | Android, iOS, Flutter, React Native | Apache 2.0 Crashlytics/Embrace alternative: adaptive capture, ANRs, traces, MCP AI debugging |
+| **[SigNoz](https://github.com/SigNoz/signoz)** | [![Stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social)](https://github.com/SigNoz/signoz/stargazers) | Android, iOS (via OTel) | OTel-native APM backend: ingests traces/metrics/logs from OTel Android/Swift into ClickHouse |
+| **[PLCrashReporter](https://github.com/microsoft/plcrashreporter)** | [![Stars](https://img.shields.io/github/stars/microsoft/plcrashreporter?style=social)](https://github.com/microsoft/plcrashreporter/stargazers) | iOS, macOS, tvOS | Industry-standard MIT crash reporting engine powering commercial & open-source SDKs |
+| **[KSCrash](https://github.com/kstenerud/KSCrash)** | [![Stars](https://img.shields.io/github/stars/kstenerud/KSCrash?style=social)](https://github.com/kstenerud/KSCrash/stargazers) | iOS, macOS, tvOS | Comprehensive crash reporter: Mach exceptions, signals, C++ exceptions, Obj-C/Swift errors, zombies |
+| **[xCrash (iQIYI)](https://github.com/iqiyi/xCrash)** | [![Stars](https://img.shields.io/github/stars/iqiyi/xCrash?style=social)](https://github.com/iqiyi/xCrash/stargazers) | Android | Battle-tested crash library: Java exceptions, native C/C++ crashes, ANRs, OOM-safe |
+| **[BugSnag Open-Source SDKs](https://github.com/bugsnag/bugsnag-android)** | [![Stars](https://img.shields.io/github/stars/bugsnag/bugsnag-android?style=social)](https://github.com/bugsnag/bugsnag-android/stargazers) | Android, iOS, React Native, Flutter | MIT/Apache SDKs for crash & breadcrumb collection, adaptable to custom OTLP/error backends |
+| **[Noibu Session Replay Android](https://github.com/Noibu/session-replay-android)** | [![Stars](https://img.shields.io/github/stars/Noibu/session-replay-android?style=social)](https://github.com/Noibu/session-replay-android/stargazers) | Android, Jetpack Compose | Open-source UI interaction replays, lifecycle milestones, uncaught exceptions |
+| **[Mobile OTel SDK (barrysolomon)](https://github.com/barrysolomon/mobile-otel)** | [![Stars](https://img.shields.io/github/stars/barrysolomon/mobile-otel?style=social)](https://github.com/barrysolomon/mobile-otel/stargazers) | Android, iOS, React Native | OTel-native RUM SDK: on-device crash-safe ring buffers, conditional policy-driven export |
+| **[Grafana Faro & Mobile O11y Demo](https://github.com/grafana/mobile-o11y-demo)** | [![Stars](https://img.shields.io/github/stars/grafana/mobile-o11y-demo?style=social)](https://github.com/grafana/mobile-o11y-demo/stargazers) | Android, iOS | Reference architecture + dashboards: OTel RUM pipelines → Grafana Loki/Tempo |
+| **[PostHog Mobile](https://github.com/PostHog/posthog)** | [![Stars](https://img.shields.io/github/stars/PostHog/posthog?style=social)](https://github.com/PostHog/posthog/stargazers) | iOS, Android, React Native, Flutter | Open-source product OS: session replay, crash capture, feature flags, analytics |
+| **[Quash Max](https://github.com/quashai/quash)** | [![Stars](https://img.shields.io/github/stars/quashai/quash?style=social)](https://github.com/quashai/quash/stargazers) | Android, iOS, React Native, Flutter | All-in-one bug reporting & crash analytics: shake-to-report, device logs, self-hosted backend |
+| **[ACRA](https://github.com/ACRA/acra)** | [![Stars](https://img.shields.io/github/stars/ACRA/acra?style=social)](https://github.com/ACRA/acra/stargazers) | Android | Mature self-hosted crash collection with customizable senders (Acrarium backend) |
+| **[Matrix (Tencent)](https://github.com/Tencent/matrix)** | [![Stars](https://img.shields.io/github/stars/Tencent/matrix?style=social)](https://github.com/Tencent/matrix/stargazers) | Android, iOS | APM framework: UI jank, frame drops, ANRs, memory leaks, I/O bottlenecks |
+| **[LeakCanary (Square)](https://github.com/square/leakcanary)** | [![Stars](https://img.shields.io/github/stars/square/leakcanary?style=social)](https://github.com/square/leakcanary/stargazers) | Android | Automated memory leak detection & heap dump analysis |
+| **[otel-kmp](https://github.com/open-telemetry/opentelemetry-kotlin)** | [![Stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-kotlin?style=social)](https://github.com/open-telemetry/opentelemetry-kotlin/stargazers) | KMP (Android + iOS) | Unified distributed tracing & RUM spans across shared Kotlin Multiplatform codebases |
 
+> **Star counts** are live via badges (style=social). Click any badge to view stargazers. Table sorted by stars **descending** (as of Dec 2024).
 
+---
 
-**Open-source emphasis**: This section is heavily expanded with every major active project for OpenTelemetry mobile RUM SDKs, self-hosted Crashlytics alternatives, open-source mobile session replay, adaptive on-device crash buffers, and cross-platform error-tracking backends — ideal for mobile engineers, SREs, and platform teams building privacy-first mobile observability.
+### 🔧 Frameworks for Building Custom Stacks
 
+Combine **OpenTelemetry Android / Swift** or **Measure** with **OpenTelemetry Collector**, **OpenObserve / SigNoz / Grafana Tempo**, and **OpenReplay** for a complete, vendor-independent mobile RUM and session replay stack. 🛠️
 
+---
 
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
+## 🤝 How to Contribute
 
+1. **Fork** the repo 🍴
+2. **Add/edit** entries in `README.md` (follow existing format)
+3. **Include**: name, link, 1–2 sentence description, pricing (SaaS), free tier/trial details, company size, platforms, and whether SaaS or open-source
+4. **Submit PR** with a short explanation ✨
 
+---
 
-## Table of Contents
+## 📜 Disclaimer
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+- This is a **community-curated** list — not exhaustive and not an endorsement 📋
+- Mobile RUM and session replay SDKs capturing user interactions, screen recordings, IP addresses, or device identifiers **must** implement PII masking and comply with **GDPR**, **CCPA**, Apple App Store / Google Play privacy manifests, and **HIPAA** ⚖️
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+---
 
-- [How to Contribute](#how-to-contribute)
+## ⭐ Star History
 
-- [Disclaimer](#disclaimer)
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Mobile-Real-User-Monitoring-Rum&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Mobile-Real-User-Monitoring-Rum&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Mobile-Real-User-Monitoring-Rum&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Mobile-Real-User-Monitoring-Rum&type=date&legend=top-left)
 
+---
 
+## 💖 Support
 
-## SaaS/Hosted Platforms
+If you find this curated list helpful, please consider:
 
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing improvements
+- 📢 **Sharing** with your mobile engineering teams
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
 
+Your support keeps this list updated and comprehensive for the mobile observability community! 🚀
 
-- **[Datadog Mobile Real User Monitoring (RUM)](https://www.datadoghq.com/products/digital-experience/real-user-monitoring/)**  
+---
 
-  Full-stack mobile RUM and Session Replay across Android, iOS, React Native, Flutter, and Kotlin Multiplatform correlated directly with backend APM traces.
-
-
-
-- **[Sentry](https://sentry.io)**  
-
-  Application monitoring platform delivering mobile crash reporting, ANR detection, release health tracking, distributed tracing, and mobile session replay.
-
-
-
-- **[Embrace](https://embrace.io)**  
-
-  OpenTelemetry-powered mobile observability platform capturing 100% of user sessions, ANRs, OOMs, network calls, and technical performance metrics.
-
-
-
-- **[Firebase Crashlytics](https://google.com)**  
-
-  Lightweight real-time crash reporter and performance monitoring suite by Google tracking fatal crashes, non-fatal exceptions, and app startup stability.
-
-
-
-- **[Instabug (Luciq)](https://instabug.com)**  
-
-  Mobile observability and in-app bug reporting platform combining shake-to-report feedback, crash analytics, session replay, and APM performance monitoring.
-
-
-
-- **[New Relic Mobile](https://newrelic.com)**  
-
-  Mobile APM and RUM solution monitoring crash rates, HTTP network errors, slow interaction traces, and device/OS fragmentation across iOS and Android.
-
-
-
-- **[Dynatrace Mobile](https://dynatrace.com)**  
-
-  AI-driven mobile real user monitoring capturing user journeys, crash analytics, apdex ratings, and automated root-cause correlation with backend services.
-
-
-
-- **[BugSnag (SmartBear)](https://bugsnag.com)**  
-
-  Mobile stability management and error monitoring platform tracking release crash-free rates, NDK/native stack traces, and diagnostic breadcrumbs.
-
-
-
-- **[Cisco AppDynamics Mobile RUM](https://appdynamics.com)**  
-
-  Enterprise mobile real user monitoring correlating mobile app crashes, network requests, and UI responsiveness with end-to-end business transactions.
-
-
-
-- **[Raygun](https://raygun.com)**  
-
-  Crash reporting and real user monitoring suite providing granular stack traces, app load timing, and user session tracking for mobile and cross-platform apps.
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[Measure](https://github.com/measure-sh/measure)**  
-
-  Apache 2.0 open-source alternative to Firebase Crashlytics and Embrace supporting Android, iOS, Flutter, and React Native with adaptive capture, ANRs, traces, and MCP AI debugging.
-
-
-
-- **[OpenTelemetry Android (`opentelemetry-android`)](https://github.com/open-telemetry/opentelemetry-android)**  
-
-  Official CNCF OpenTelemetry mobile RUM SDK for Android automatically instrumenting Activity/Fragment lifecycles, slow/frozen rendering, crashes, ANRs, and OkHttp calls.
-
-
-
-- **[OpenTelemetry Swift (`opentelemetry-swift`)](https://github.com/open-telemetry/opentelemetry-swift)**  
-
-  Official CNCF OpenTelemetry SDK for iOS, iPadOS, tvOS, and watchOS capturing UIKit/SwiftUI view lifecycles, URLSession network spans, and OTLP telemetry.
-
-
-
-- **[Sentry (Self-Hosted & Mobile SDKs)](https://github.com/getsentry/sentry)**  
-
-  Open-source error tracking and mobile performance monitoring backend paired with open-source Android, iOS, React Native, and Flutter SDKs.
-
-
-
-- **[OpenObserve (Mobile RUM & Session Replay)](https://github.com/openobserve/openobserve)**  
-
-  High-performance open-source observability platform featuring native Android, iOS, and React Native RUM SDKs with session replay, error tracking, and Parquet/S3 storage.
-
-
-
-- **[OpenReplay](https://github.com/openreplay/openreplay)**  
-
-  Self-hosted open-source session replay and frontend observability suite offering native session replay trackers for iOS, Android, and React Native (`openreplay/android-tracker`).
-
-
-
-- **[Mobile OTel SDK (`barrysolomon/mobile-otel`)](https://github.com/barrysolomon/mobile-otel)**  
-
-  OpenTelemetry-native mobile RUM SDK for Android, iOS, and React Native featuring on-device crash-safe ring buffers and conditional policy-driven export around crashes/ANRs.
-
-
-
-- **[GlitchTip](https://gitlab.com)**  
-
-  Lightweight, open-source Sentry-compatible error tracking and uptime monitoring platform working out-of-the-box with official Sentry mobile SDKs.
-
-
-
-- **[Grafana Faro & Mobile O11y Demo](https://github.com/grafana/mobile-o11y-demo)**  
-
-  Open-source reference architecture and Grafana dashboards connecting native Android and iOS OpenTelemetry RUM pipelines into Grafana Loki and Tempo.
-
-
-
-- **[PostHog (Mobile Session Replay & Analytics)](https://github.com)**  
-
-  Open-source product OS providing mobile SDKs (iOS, Android, React Native, Flutter) with mobile session replay, crash/exception capture, and feature flags.
-
-
-
-- **[Quash Max](https://github.com)**  
-
-  Open-source all-in-one mobile bug reporting and crash analytics tool with shake-to-report replays, device logs, and Spring Boot/Next.js self-hosted backend.
-
-
-
-- **[SigNoz](https://github.com)**  
-
-  OpenTelemetry-native APM and observability backend ingesting OTLP traces, metrics, and logs from `opentelemetry-android` and `opentelemetry-swift` into ClickHouse.
-
-
-
-- **[PLCrashReporter](https://github.com)**  
-
-  Industry-standard MIT-licensed in-process crash reporting engine for iOS, macOS, and tvOS powering leading commercial and open-source mobile crash SDKs.
-
-
-
-- **[KSCrash](https://github.com)**  
-
-  Comprehensive open-source iOS/Apple crash reporter handling Mach exceptions, signals, C++ exceptions, uncaught Objective-C/Swift errors, and zombie objects.
-
-
-
-- **[xCrash (iQIYI)](https://github.com)**  
-
-  Battle-tested open-source Android crash reporting library capturing Java exceptions, native C/C++ crashes, and ANRs reliably even under out-of-memory conditions.
-
-
-
-- **[BugSnag Open-Source Mobile SDKs](https://github.com/bugsnag/bugsnag-android)**  
-
-  MIT/Apache-licensed open-source Android, Cocoa, React Native, and Flutter crash and breadcrumb collection SDKs adaptable to custom OTLP/error backends.
-
-
-
-- **[Noibu Android Session Replay](https://github.com/Noibu/session-replay-android)**  
-
-  Open-source Android and Jetpack Compose SDK for capturing UI interaction session replays, lifecycle milestones, and uncaught exceptions.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **[OpenRUM](https://github.com/topics/openrum)** for a self-hosted high-throughput frontend and client-side error, API latency, and user journey console.
-
-- **[ACRA (Application Crash Reports for Android)](https://github.com)** for mature, self-hosted Android crash report collection with customizable backend senders (Acrarium).
-
-- **[Matrix (Tencent)](https://github.com)** for an Android/iOS APM framework detecting UI jank, frame drops, ANRs, memory leaks, and I/O bottlenecks.
-
-- **[LeakCanary (Square)](https://github.com)** for automated memory leak detection and heap dump analysis in Android applications.
-
-- **[otel-kmp (Kotlin Multiplatform OpenTelemetry)](https://www.myhappyplace.dev/blog/opentelemetry-kotlin-multiplatform-tracing-android-ios/)** for unified distributed tracing and RUM spans across shared Android and iOS codebases.
-
-
-
-**Frameworks for building custom systems**: Combine **OpenTelemetry Android / Swift** or **Measure** with **OpenTelemetry Collector**, **OpenObserve / SigNoz / Grafana Tempo**, and **OpenReplay** for a complete, vendor-independent mobile RUM and session replay stack.
-
-
-
-## How to Contribute
-
-
-
-1. Fork the repo.
-
-2. Add/edit entries in `README.md` (follow existing format).
-
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-
-4. Submit PR with a short explanation.
-
-
-
-Star the repo if you find it useful!
-
-
-
-## Disclaimer
-
-
-
-- This is a **community-curated** list — not exhaustive and not an endorsement.
-
-- Mobile RUM and session replay SDKs capturing user interactions, screen recordings, IP addresses, or device identifiers must implement PII masking and comply with GDPR, CCPA, Apple App Store / Google Play privacy manifests, and HIPAA.
+<p align="center">
+  Made with ❤️ for mobile engineers, SREs, and platform teams worldwide
+</p>
